@@ -11,7 +11,7 @@ const allowedOrigins = [
   'http://localhost:3000',
   'http://localhost:3001',
   'http://127.0.0.1:3000',
-  'https://yourdomain.com',
+  'https://educase-assignment-fe.netlify.app',
 ];
 
 const corsOptions = {
@@ -102,8 +102,6 @@ const MONGODB_URI = process.env.MONGODB_URI || 'mongodb://localhost:27017/popx';
 const connectDB = async () => {
   try {
     await mongoose.connect(MONGODB_URI, {
-      useNewUrlParser: true,
-      useUnifiedTopology: true,
       serverSelectionTimeoutMS: 10000,
       socketTimeoutMS: 45000,
     });
